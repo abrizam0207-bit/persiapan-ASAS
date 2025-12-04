@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: 'Archivo', sans-serif;
+    background-color: #FFEDED;
+}
+#card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 127px;
+}
+.container{
+background-color: #fff;
+width: 250px;
+height: 450px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+border-radius: 6px;
+}
+.kiri img{
+    /* width: 210px;
+    height: 190px; */
+    padding-left:12px ;
+    padding-top: 8px;
+}
+.kanan h1{
+    font-size: 20px;
+    padding-left: 12px;
+}
+.kanan h4{
+    font-size: 12px;
+    padding-left: 12px;
+}
+.kanan .high{
+    font-size: 9px;
+    line-height: 20px;
+    padding-left: 12px;
+}
+.tengah{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 100vh; */
+    gap: 5px;
+}
+.usb{
+    background-color: #666;
+    width: 50px;
+    height: 18px;
+    font-size:10px ;
+    text-align: center;
+    padding-top: 6px;
+    color: #fff;
+    border-radius: 6px;
+}
+.noise{
+    background-color: #666;
+    width: 80px;
+    height: 18px;
+    font-size:10px ;
+    text-align: center;
+    padding-top: 6px;
+    color: #fff;
+    border-radius: 6px;
+}
+.mode{
+    background-color: #666;
+    width: 90px;
+    height: 18px;
+    font-size:10px ;
+    text-align: center;
+    padding-top: 6px;
+    color: #fff;
+    border-radius: 6px;
+}
+.add{
+    background-color: #000;
+    color: #fff;
+    line-height: 20px;
+    font-size: 9px;
+    width: 101px;
+    height: 32px;
+    border: none;
+    border-radius: 4px;
+    margin-right: 5px;
+    margin-left: 12px;
+}
+.add:hover{
+    background-color: #444;
+    cursor: pointer;
+}
+.view{
+    color: #000;
+    background-color: transparent;
+    border-radius: 4px;
+    width: 101px;
+    height: 32px;
+    font-size: 9px;
+}
+/* #master-card{
+    display: none;
+} */
+
+
+
+
+
+
+@media (min-width: 768px) {
+ #card{
+    margin-top: 250px;
+ }
+ .container{
+    display: flex;
+    flex-direction: row;
+    background-color: #fff;
+    width: 480px;
+    height: 215px;
+    border-radius: 6px;
+ }
+ .container p{
+    font-size: 9px;
+ }
+ .kiri img{
+    margin-top: 5px;
+ }
+ .tengah{
+    margin-top: -8px;
+    margin-left: 10px;
+ }
+ .high{
+    margin-top: -8px;
+ }
+ .tombol{
+    margin-top: -5px;
+ }
+}
